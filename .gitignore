@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# virtual env
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# secrets
+.env
+
+# vscode
+.vscode/
